@@ -1,0 +1,89 @@
+#map {
+    height: 100vh
+}
+
+#map-container {
+    position: relative;
+}
+
+#search-container {
+    position: absolute;
+    z-index: 1000;
+    top: 5px;
+    left: 45px;
+    background-color: rgba(255, 255, 255, 0.75);
+    padding: 25px;
+}
+
+#search-results {
+    max-height: 80vh;
+    overflow-y:scroll;
+}
+
+#search-results > div, #recommend-results > div {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.result-item {
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+
+.result-info {
+    flex: 1;
+}
+
+.result-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.result-attribution {
+    font-size: 12px;
+    color: #666;
+}
+
+.result-attribution img {
+    vertical-align: middle;
+}
+
+.result-attribution a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+.tabs {
+    margin-bottom: 10px;
+}
+
+.tab-btn {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.tab-btn.active {
+    background-color: #333;
+    color: white;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.loading {
+    color: #666;
+    padding: 10px;
+}
+
+.error {
+    color: red;
+    padding: 10px;
+}
